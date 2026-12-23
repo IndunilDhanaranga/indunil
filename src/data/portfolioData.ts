@@ -300,8 +300,8 @@ export const EXPERIENCES: ExperienceItem[] = [
   },
   {
     id: 'bsc-computer-science',
-    title: 'Bachelor of Computer Science (Hons)',
-    period: 'Information and Communication Technology',
+    title: 'Information and Communication Technology (Hons)',
+    period: '04/2019 – 01/2024',
     description: 'University of Jaffna',
     dotTone: 'muted',
   },
